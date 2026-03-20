@@ -1,0 +1,1 @@
+Dyslexia Reader Privacy Policy
